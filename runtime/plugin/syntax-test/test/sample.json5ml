@@ -1,0 +1,29 @@
+{
+  // This is a comment
+  name: "John Doe",
+  'single-quoted-key': 'single quoted value',
+  age: 30,
+  balance: +42.5,
+  hex: 0xFF,
+  decimal: .5,
+  trailingDecimal: 5.,
+  active: true,
+  nothing: null,
+  infinity: Infinity,
+  negInfinity: -Infinity,
+  notANumber: NaN,
+  /* Multi-line
+     comment */
+  tags: ["developer", "tester",], // trailing comma allowed
+}
+{
+  // Second object in the same file
+  id: 2,
+  data: {
+    nested: true,
+  },
+}
+{
+  id: 3,
+  simple: "third object",
+}
